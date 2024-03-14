@@ -8,8 +8,8 @@ Recordar que el reporte mencionado representa una recopilación de datos que int
 
 ## Estructura
 Los códigos del repositorio se agrupan en 2 carpetas principales, donde:
-    * Panorama CTCI: Datos y generación de gráficos correspondientes al **Capítulo I** del reporte.
-    * Caracterización CTCI en Salud: Datos y generación de gráficos correspondientes al **Capítulo II** del reporte.
+- Panorama CTCI: Datos y generación de gráficos correspondientes al **Capítulo I** del reporte.
+- Caracterización CTCI en Salud: Datos y generación de gráficos correspondientes al **Capítulo II** del reporte.
 
 Dentro de cada carpeta se encuentran los notebooks con los que se generaron los gráficos, y además las carpetas con los gráficos ya generados.
 
