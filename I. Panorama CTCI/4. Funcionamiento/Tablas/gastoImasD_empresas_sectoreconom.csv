@@ -1,0 +1,26 @@
+Sector,Gasto
+S: Otras actividades de servicios,13720
+"R: Actividades artísticas, de entretenimiento y recreativas",434
+Q: Actividades de atención a la salud humana y asistencia social,18829
+P: Enseñanza,2356
+"O: Administración pública y defensa; planes de seguridad
+social de afiliación obligatoria",76
+N: Actividades de servicio administrativo y de apoyo,10785
+M72: Investigación científica y desarrollo,85838
+M71: Actividades de arquitectura e ingeniería; ensayos y análisis técnicos,46928
+M70: Actividades de oficinas principales; actividades de consultoría de gestión,7619
+"M: Actividades profesionales, científicas y técnicas (Excepto 70, 71 y 72)",9718
+L: Actividades inmobiliarias,0
+K: Actividades financieras y de seguros,11588
+J: Información y comunicaciones,70255
+I: Actividades de alojamiento y servicio de comidas,12
+H: Transporte y almacenamiento,2941
+"G: Comercio al por mayor y al por menor, reparación de vehículos automotores y motocicletas",66630
+F: Construcción,1872
+"E: Suministro de agua, evacuación de aguas residuales, gestión de desechos y descontaminación",1674
+"D: Suministro de electricidad, gas, vapor y aire acondicionado",1719
+"C21: Fabricación de productos farmacéuticos, sustancias químicas medicinales y productos botánicos de uso farmacéutico",36951
+C20: Fabricación de sustancias y productos químicos,19872
+C: Industrias manufactureras (Excepto divisiones 20 y 21),72618
+B: Explotación de minas y canteras,48364
+"A: Agricultura, ganadería, silvicultura y pesca",46306
